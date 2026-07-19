@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+*.lockb
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# oh-my-pi specific
+.oh-my-pi/
+~/.oh-my-pi/
+sessions/
+*.session.json
+
+# MCP server data
+.mcp/
+qdrant_data/
+vector_db/
+
+# Memory data (TencentDB Agent Memory)
+.memory-tencentdb/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
